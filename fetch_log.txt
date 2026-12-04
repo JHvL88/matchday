@@ -94,7 +94,7 @@ ok football-data/2425/E0.csv   197110 bytes  sha256 d0c8ce4a96d8
 ok football-data/2425/E1.csv   286983 bytes  sha256 f34c340446c9
 ok football-data/2526/E0.csv   203438 bytes  sha256 3e3a8352f9ad
 ok football-data/2526/E1.csv   294390 bytes  sha256 98954c319950
-ok football-data/2627/E0.csv    58779 bytes  sha256 2d43c5eaa6a3
+ok football-data/2627/E0.csv    63235 bytes  sha256 5e260242d3dc
 ok football-data/2627/E1.csv   105325 bytes  sha256 644bcecd79bf
 ok football-data/0506/SP1.csv    98942 bytes  sha256 97efa4458083
 ok football-data/0506/SP2.csv   106881 bytes  sha256 c62550d2f8da
@@ -138,8 +138,8 @@ ok football-data/2425/SP1.csv   192863 bytes  sha256 c086e96d6a53
 ok football-data/2425/SP2.csv   230032 bytes  sha256 60a8a03e5a47
 ok football-data/2526/SP1.csv   197653 bytes  sha256 4ca2e285f3ee
 ok football-data/2526/SP2.csv   237701 bytes  sha256 4986060e5c1d
-ok football-data/2627/SP1.csv    65769 bytes  sha256 a2335943ab3a
-ok football-data/2627/SP2.csv    81346 bytes  sha256 4d51e5b9a7b9
+ok football-data/2627/SP1.csv    67173 bytes  sha256 8aecd4b8f7c6
+ok football-data/2627/SP2.csv    81796 bytes  sha256 a20cfc2368df
 ok football-data/0506/I1.csv    99857 bytes  sha256 80458af45e2b
 ok football-data/0506/I2.csv   104590 bytes  sha256 020def7afe91
 ok football-data/0607/I1.csv   100110 bytes  sha256 e036aa5c2791
@@ -182,8 +182,8 @@ ok football-data/2425/I1.csv   191722 bytes  sha256 79d87a5b1877
 ok football-data/2425/I2.csv   192674 bytes  sha256 ec5aa4ff25da
 ok football-data/2526/I1.csv   196217 bytes  sha256 709ae279617d
 ok football-data/2526/I2.csv   190966 bytes  sha256 ed4bcece92bb
-ok football-data/2627/I1.csv    60764 bytes  sha256 34dd5b3e3470
-ok football-data/2627/I2.csv    66335 bytes  sha256 240fa33160ba
+ok football-data/2627/I1.csv    61711 bytes  sha256 e996b9bf5736
+ok football-data/2627/I2.csv    66811 bytes  sha256 322d3226e460
 ok football-data/0506/F1.csv    93075 bytes  sha256 2803806bb3c4
 ok football-data/0506/F2.csv    86575 bytes  sha256 fbe8a50227b7
 ok football-data/0607/F1.csv    95042 bytes  sha256 aaf29a1df791
