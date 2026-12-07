@@ -94,7 +94,7 @@ ok football-data/2425/E0.csv   197110 bytes  sha256 d0c8ce4a96d8
 ok football-data/2425/E1.csv   286983 bytes  sha256 f34c340446c9
 ok football-data/2526/E0.csv   203438 bytes  sha256 3e3a8352f9ad
 ok football-data/2526/E1.csv   294390 bytes  sha256 98954c319950
-ok football-data/2627/E0.csv    63235 bytes  sha256 5e260242d3dc
+ok football-data/2627/E0.csv    63712 bytes  sha256 4ebfb0d47637
 ok football-data/2627/E1.csv   105325 bytes  sha256 644bcecd79bf
 ok football-data/0506/SP1.csv    98942 bytes  sha256 97efa4458083
 ok football-data/0506/SP2.csv   106881 bytes  sha256 c62550d2f8da
